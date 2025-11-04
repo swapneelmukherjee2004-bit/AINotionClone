@@ -1,4 +1,4 @@
-// App.jsx - Main Component
+
 import React, { useState, useEffect, useRef } from 'react';
 import { 
   Plus, Trash2, FileText, Sparkles, Users, 
@@ -8,7 +8,7 @@ import {
 } from 'lucide-react';
 import './App.css';
 
-// Utility Functions
+
 const generateColor = () => {
   const colors = [
     '#ef4444', '#f59e0b', '#10b981', '#3b82f6', 
@@ -33,7 +33,7 @@ const formatDate = (timestamp) => {
   });
 };
 
-// Main App Component
+
 function App() {
   const [pages, setPages] = useState([]);
   const [currentPageId, setCurrentPageId] = useState(null);
@@ -57,7 +57,7 @@ function App() {
   const cursorUpdateInterval = useRef(null);
   const saveTimeoutRef = useRef(null);
 
-  // Initialize app
+
   useEffect(() => {
     loadPages();
     startCursorBroadcast();
@@ -73,7 +73,7 @@ function App() {
     };
   }, []);
 
-  // Load pages from localStorage
+ 
   const loadPages = () => {
     try {
       const savedPages = localStorage.getItem('notion-clone-pages');
@@ -84,7 +84,7 @@ function App() {
           setCurrentPageId(parsedPages[0].id);
         }
       } else {
-        // Create initial pages
+        
         const initialPages = [
           {
             id: `page_${Date.now()}`,
@@ -130,7 +130,7 @@ Welcome to the world of AI Notion Clone
     }
   };
 
-  // Save pages to localStorage
+  
   const savePages = (pagesToSave) => {
     try {
       setIsSaving(true);
@@ -143,7 +143,7 @@ Welcome to the world of AI Notion Clone
     }
   };
 
-  // Auto-save with debounce
+ 
   useEffect(() => {
     if (!isLoading && pages.length > 0) {
       if (saveTimeoutRef.current) {
@@ -155,7 +155,7 @@ Welcome to the world of AI Notion Clone
     }
   }, [pages, isLoading]);
 
-  // Simulate collaborators
+  
   const simulateCollaborators = () => {
     const mockCollaborators = [
       { id: 'user_1', name: 'Sarah Chen', color: '#3b82f6' },
@@ -163,7 +163,7 @@ Welcome to the world of AI Notion Clone
     ];
     setCollaborators(mockCollaborators);
     
-    // Simulate cursor movements
+    
     setInterval(() => {
       const newCursors = {};
       mockCollaborators.forEach(user => {
@@ -180,9 +180,9 @@ Welcome to the world of AI Notion Clone
   };
 
   const startCursorBroadcast = () => {
-    // In real app, broadcast cursor position via WebSocket
+   
     cursorUpdateInterval.current = setInterval(() => {
-      // Simulate cursor broadcast
+    
     }, 100);
   };
 
@@ -292,7 +292,7 @@ Welcome to the world of AI Notion Clone
     setIsGenerating(true);
     setAiResponse('');
 
-    // Simulate AI processing
+    
     await new Promise(resolve => setTimeout(resolve, 1500));
 
     const responses = {
