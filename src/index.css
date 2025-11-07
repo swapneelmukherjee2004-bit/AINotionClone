@@ -1,9 +1,4 @@
-/* ===================================
-   AI NOTION CLONE - COMPLETE STYLES
-   Compatible with VS Code & Vite
-   =================================== */
 
-/* === RESET & BASE === */
 * {
   margin: 0;
   padding: 0;
@@ -29,7 +24,7 @@ body {
   height: 100%;
 }
 
-/* === MAIN CONTAINER === */
+
 .app-container {
   display: flex;
   height: 100vh;
@@ -37,7 +32,7 @@ body {
   overflow: hidden;
 }
 
-/* === SIDEBAR === */
+
 .sidebar {
   width: 280px;
   background-color: #0f172a;
@@ -102,7 +97,7 @@ body {
   color: #94a3b8;
 }
 
-/* === PAGES LIST === */
+
 .pages-list {
   flex: 1;
   overflow-y: auto;
@@ -191,7 +186,7 @@ body {
   background-color: rgba(239, 68, 68, 0.15);
 }
 
-/* === NEW PAGE SECTION === */
+
 .new-page-section {
   padding: 0.75rem;
   border-top: 1px solid #1e293b;
@@ -225,7 +220,6 @@ body {
   transform: translateY(0);
 }
 
-/* === COLLABORATORS === */
 .collaborators-section {
   padding: 0.75rem;
   border-top: 1px solid #1e293b;
@@ -273,7 +267,7 @@ body {
   font-weight: 500;
 }
 
-/* === MAIN CONTENT === */
+
 .main-content {
   flex: 1;
   display: flex;
@@ -282,7 +276,7 @@ body {
   min-width: 0;
 }
 
-/* === TOOLBAR === */
+
 .toolbar {
   border-bottom: 1px solid #1e293b;
   background-color: rgba(15, 23, 42, 0.95);
@@ -410,7 +404,7 @@ body {
   transform: translateY(0);
 }
 
-/* === EDITOR CONTAINER === */
+
 .editor-container {
   flex: 1;
   overflow: hidden;
@@ -465,7 +459,7 @@ body {
   color: #475569;
 }
 
-/* === LIVE CURSORS === */
+
 .live-cursor {
   position: absolute;
   pointer-events: none;
@@ -492,7 +486,7 @@ body {
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
 }
 
-/* === AI PANEL === */
+
 .ai-panel {
   width: 400px;
   border-left: 1px solid #1e293b;
@@ -702,7 +696,7 @@ body {
   border-color: #475569;
 }
 
-/* === EMPTY STATE === */
+
 .empty-state {
   flex: 1;
   display: flex;
@@ -757,7 +751,7 @@ body {
   box-shadow: 0 8px 16px rgba(147, 51, 234, 0.4);
 }
 
-/* === LOADING STATE === */
+
 .loading-container {
   display: flex;
   align-items: center;
@@ -779,7 +773,7 @@ body {
   font-weight: 500;
 }
 
-/* === SCROLLBAR === */
+
 ::-webkit-scrollbar {
   width: 10px;
   height: 10px;
@@ -799,7 +793,7 @@ body {
   background: #475569;
 }
 
-/* === TEXT SELECTION === */
+
 ::selection {
   background-color: rgba(147, 51, 234, 0.3);
   color: #f1f5f9;
@@ -810,7 +804,7 @@ body {
   color: #f1f5f9;
 }
 
-/* === RESPONSIVE === */
+
 @media (max-width: 1280px) {
   .ai-panel {
     width: 350px;
@@ -896,7 +890,6 @@ body {
   }
 }
 
-/* === ACCESSIBILITY === */
 button:focus-visible,
 input:focus-visible,
 textarea:focus-visible {
@@ -916,7 +909,7 @@ textarea:focus-visible {
   border-width: 0;
 }
 
-/* === PRINT === */
+
 @media print {
   .sidebar,
   .toolbar,
